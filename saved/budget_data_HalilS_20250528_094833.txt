@@ -1,0 +1,16 @@
+Kategori,Tür,Miktar,Toplam Gelir,Toplam Gider,Arta Kalan
+Yemek Kartı,Gider,500,11000.00,6300.00,4700.00
+Ulaşım (Toplu Taşıma),Gider,1000,11000.00,6300.00,4700.00
+Sağlık Sigortası,Gider,0,11000.00,6300.00,4700.00
+Okul Harçları,Gider,0,11000.00,6300.00,4700.00
+Kıyafet,Gider,2500,11000.00,6300.00,4700.00
+Kitap/Kırtasiye,Gider,500,11000.00,6300.00,4700.00
+Kira/KYK,Gider,0,11000.00,6300.00,4700.00
+İnternet ve Telefon,Gider,550,11000.00,6300.00,4700.00
+Gıda ve Market,Gider,1000,11000.00,6300.00,4700.00
+Eğlence,Gider,250.00,11000.00,6300.00,4700.00
+Staj Geliri,Gelir,3000,11000.00,6300.00,4700.00
+Part-time İş,Gelir,2500,11000.00,6300.00,4700.00
+Eğitim Kredisi,Gelir,0,11000.00,6300.00,4700.00
+Aylık Burs,Gelir,0,11000.00,6300.00,4700.00
+Aile Desteği,Gelir,5500.00,11000.00,6300.00,4700.00
